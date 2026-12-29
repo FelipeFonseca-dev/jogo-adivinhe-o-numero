@@ -1,0 +1,46 @@
+body {
+    margin: 0;
+    background-color: white;
+    font-family: Arial, Helvetica, sans-serif;
+    text-align: center;
+}
+
+header {
+    background-color: blueviolet;
+    padding: 24px;
+}
+
+h1 {
+    color: white;
+    margin: 0;
+}
+
+main {
+    padding: 40px;
+}
+
+.grande {
+    font-size: 20px;
+    padding: 10px;
+    border-radius: 8px;
+}
+
+.grande.pointer {
+    background-color: blueviolet;
+    color: white;
+    border: none;
+    cursor: pointer;
+}
+
+#resposta {
+    margin-top: 20px;
+}
+
+.medio {
+    font-size: 20px;
+    background-color: gainsboro;
+    border-radius: 8px;
+    color: black;
+    border-color: gainsboro;
+    cursor: pointer;
+}
